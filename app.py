@@ -32,6 +32,12 @@ st.set_page_config(page_title="OpsFlo AI Assignment", page_icon="🛠️", layou
 st.title("OpsFlo AI Developer Assignment")
 st.caption("Task 1: Intelligent Maintenance Agent · Task 4: Maintenance RAG Assistant · by Nuaman M")
 
+if not os.getenv("GROQ_API_KEY"):
+    from dotenv import find_dotenv, load_dotenv
+    load_dotenv(find_dotenv())
+if not os.getenv("GROQ_API_KEY"):
+    st.error("GROQ_API_KEY is not set. Add it in Streamlit Cloud under Settings > Secrets, or in a local .env file.")
+
 tab1, tab4 = st.tabs(["Task 1 · Maintenance Agent", "Task 4 · RAG Assistant"])
 
 # ---------------- Task 1 ----------------

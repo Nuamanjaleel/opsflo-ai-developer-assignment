@@ -22,7 +22,12 @@ copy .env.example .env       # then put your GROQ_API_KEY in .env
 ```
 
 ## Run
-See the README inside each task folder.
+**Web demo (both tasks):** `streamlit run app.py`
+
+**Command line:** see the README inside each task folder.
+
+## Live demo
+_Streamlit Community Cloud link: to be added after deployment._
 
 ## Results summary
 - **Task 1:** all 10 sample complaints classified with sensible category and priority (see `task-1-maintenance-agent/sample_outputs/results.json`).

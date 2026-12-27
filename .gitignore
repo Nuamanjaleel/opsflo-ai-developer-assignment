@@ -5,3 +5,4 @@ __pycache__/
 *.db
 task-4-rag-assistant/vector_db/
 .ipynb_checkpoints/
+.streamlit/secrets.toml

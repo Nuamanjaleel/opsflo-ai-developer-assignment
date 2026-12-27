@@ -1,5 +1,9 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+streamlit
 groq
 pydantic
 python-dotenv
 chromadb
 sentence-transformers
+pysqlite3-binary; sys_platform == "linux"

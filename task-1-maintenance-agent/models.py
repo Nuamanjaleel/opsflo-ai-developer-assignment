@@ -1,15 +1,28 @@
 """Structured output schema for a classified maintenance complaint.
 
-YOUR TASK (Nuaman):
-- Define a Pydantic model called `ComplaintResult` with these fields:
-    complaint: str
-    category: only one of "Electrical", "Mechanical", "Sensor", "Unknown"
-    priority: only one of "Low", "Medium", "High"
-    reason: str   (one short sentence explaining the decision)
-- Hint: `from typing import Literal` lets a field accept only fixed values,
-  e.g. Literal["Low", "Medium", "High"]. Pydantic will reject anything else.
+Pydantic validates the LLM's answer: if the model returns a category or
+priority outside the allowed values, a ValidationError is raised instead of
+bad data silently reaching the database.
 """
 from typing import Literal
-from pydantic import BaseModel
 
-# TODO: write ComplaintResult here
+from pydantic import BaseModel, Field
+
+Category = Literal["Electrical", "Mechanical", "Sensor", "Unknown"]
+Priority = Literal["Low", "Medium", "High"]
+
+
+class ComplaintResult(BaseModel):
+    complaint: str = Field(min_length=1, description="Original complaint text")
+    category: Category
+    priority: Priority
+    reason: str = Field(description="One short sentence explaining the decision")
+
+
+if __name__ == "__main__":
+    # Quick self-test: the first line is valid, the second must be rejected.
+    print(ComplaintResult(complaint="test", category="Sensor", priority="High", reason="x"))
+    try:
+        ComplaintResult(complaint="test", category="Banana", priority="High", reason="x")
+    except Exception as e:
+        print("Rejected as expected:", type(e).__name__)

@@ -1,0 +1,175 @@
+[
+  {
+    "timestamp": "2026-12-28T00:15:09",
+    "question": "Why is my conveyor belt vibrating?",
+    "retrieved": [
+      {
+        "text": ", cuts, and material build-up on the belt surface.\n\n2. Vibration\nUnusual vibration on a conveyor belt is most often caused by misaligned rollers, a loose belt, worn bearings, or material stuck to the pulleys. Stop the conveyor, isolate power, and inspect roller alignment with a straight edge. Clean the pulleys and replace any bearing that feels rough when turned by hand.",
+        "source": "conveyor_belt_maintenance.txt",
+        "distance": 0.149
+      },
+      {
+        "text": "CONVEYOR BELT MAINTENANCE MANUAL (Sample document created for this assignment)\n\n1. Daily inspection\nCheck belt tension at the start of every shift. A correctly tensioned belt deflects about 2 to 3 cm when pressed at the midpoint between rollers. Look for fraying edges, cuts, and material build-up on the belt surface.",
+        "source": "conveyor_belt_maintenance.txt",
+        "distance": 0.385
+      },
+      {
+        "text": " any bearing that feels rough when turned by hand.\n\n3. Belt tracking\nIf the belt drifts to one side, adjust the tail pulley take-up screws in small steps of a quarter turn and run the belt empty for two minutes between adjustments.\n\n4. Lubrication\nLubricate roller bearings every 250 operating hours with lithium-based grease. Do not over-grease, as excess grease attracts dust.",
+        "source": "conveyor_belt_maintenance.txt",
+        "distance": 0.553
+      }
+    ],
+    "answer": "Unusual vibration is usually caused by mis‑aligned rollers, a loose belt, worn bearings, or material stuck on the pulleys. Stop the conveyor, isolate power, then check roller alignment, clean the pulleys and replace any bearing that feels rough when turned by hand. [conveyor_belt_maintenance.txt]"
+  },
+  {
+    "timestamp": "2026-12-28T00:15:09",
+    "question": "How do I inspect a conveyor belt every day?",
+    "retrieved": [
+      {
+        "text": "CONVEYOR BELT MAINTENANCE MANUAL (Sample document created for this assignment)\n\n1. Daily inspection\nCheck belt tension at the start of every shift. A correctly tensioned belt deflects about 2 to 3 cm when pressed at the midpoint between rollers. Look for fraying edges, cuts, and material build-up on the belt surface.",
+        "source": "conveyor_belt_maintenance.txt",
+        "distance": 0.358
+      },
+      {
+        "text": "PREVENTIVE MAINTENANCE SCHEDULE (Sample document created for this assignment)\n\nDaily\n- Inspect conveyor belt tension and tracking.\n- Check hydraulic oil level and look for leaks under presses.\n- Listen for unusual noise from motors and gearboxes.\n\nWeekly\n- Clean cooling fins on all electric motors.\n- Check air filters on compressors.\n\nEvery 250 operating hours\n- Grease roller and motor bearings.",
+        "source": "preventive_maintenance_schedule.txt",
+        "distance": 0.41
+      },
+      {
+        "text": " any bearing that feels rough when turned by hand.\n\n3. Belt tracking\nIf the belt drifts to one side, adjust the tail pulley take-up screws in small steps of a quarter turn and run the belt empty for two minutes between adjustments.\n\n4. Lubrication\nLubricate roller bearings every 250 operating hours with lithium-based grease. Do not over-grease, as excess grease attracts dust.",
+        "source": "conveyor_belt_maintenance.txt",
+        "distance": 0.47
+      }
+    ],
+    "answer": "- At the start of each shift, check the belt tension: press the belt at the midpoint between rollers and verify it deflects about 2–3 cm. Look for frayed edges, cuts, or material buildup on the belt surface. [conveyor_belt_maintenance.txt]  \n- Inspect belt tracking: watch the belt as it runs and note any drift to one side. If it drifts, adjust the tail‑pulley take‑up screws in quarter‑turn increments, running the belt empty for two minutes between adjustments. [conveyor_belt_maintenance.txt]  \n- Listen for any unusual noises from the belt, motors, or gearboxes while it operates. [preventive_maintenance_schedule.txt]"
+  },
+  {
+    "timestamp": "2026-12-28T00:15:10",
+    "question": "The motor smells like something is burning. What should I do?",
+    "retrieved": [
+      {
+        "text": "nt draw, and compare it with the nameplate rating.\n\nBurning smell\nA burning smell usually means insulation damage in the windings. Shut the motor down immediately and do not restart it until an electrician has tested the winding insulation with a megger. Insulation resistance below 1 megaohm means the motor must be rewound or replaced.",
+        "source": "electric_motor_troubleshooting.txt",
+        "distance": 0.276
+      },
+      {
+        "text": "ELECTRIC MOTOR TROUBLESHOOTING GUIDE (Sample document created for this assignment)\n\nOverheating\nA motor running hotter than 80 degrees Celsius on the frame needs attention. Common causes are overloading, blocked cooling fins, low supply voltage, a failed cooling fan, or bearing friction. Clean the cooling fins, measure the current draw, and compare it with the nameplate rating.",
+        "source": "electric_motor_troubleshooting.txt",
+        "distance": 0.581
+      },
+      {
+        "text": "PREVENTIVE MAINTENANCE SCHEDULE (Sample document created for this assignment)\n\nDaily\n- Inspect conveyor belt tension and tracking.\n- Check hydraulic oil level and look for leaks under presses.\n- Listen for unusual noise from motors and gearboxes.\n\nWeekly\n- Clean cooling fins on all electric motors.\n- Check air filters on compressors.\n\nEvery 250 operating hours\n- Grease roller and motor bearings.",
+        "source": "preventive_maintenance_schedule.txt",
+        "distance": 0.617
+      }
+    ],
+    "answer": "Shut the motor down right away and keep it off. Have an electrician test the winding insulation with a megger before any restart; if the resistance is under 1 MΩ the motor will need rewinding or replacement. [electric_motor_troubleshooting.txt]"
+  },
+  {
+    "timestamp": "2026-12-28T00:15:11",
+    "question": "What should I do before starting any repair?",
+    "retrieved": [
+      {
+        "text": "otection is required near presses and compressors.\n\nElectrical hazards\nSparks, exposed wires, or a burning smell are emergencies. Stop the equipment from a safe distance using the emergency stop, keep people away, and call the electrical supervisor. Never touch a junction box that is sparking.\n\nAfter the repair\nRemove tools, reinstall all guards, remove your lock only after informing the operator, and test-run the machine before handing it back to production.",
+        "source": "safety_procedures.txt",
+        "distance": 0.573
+      },
+      {
+        "text": "PREVENTIVE MAINTENANCE SCHEDULE (Sample document created for this assignment)\n\nDaily\n- Inspect conveyor belt tension and tracking.\n- Check hydraulic oil level and look for leaks under presses.\n- Listen for unusual noise from motors and gearboxes.\n\nWeekly\n- Clean cooling fins on all electric motors.\n- Check air filters on compressors.\n\nEvery 250 operating hours\n- Grease roller and motor bearings.",
+        "source": "preventive_maintenance_schedule.txt",
+        "distance": 0.579
+      },
+      {
+        "text": "MAINTENANCE SAFETY PROCEDURES (Sample document created for this assignment)\n\nBefore any repair\nAlways perform Lockout/Tagout (LOTO) before working on equipment: switch off the machine, isolate all energy sources (electrical, hydraulic, pneumatic), attach your personal lock and tag, and verify zero energy by trying to start the machine.",
+        "source": "safety_procedures.txt",
+        "distance": 0.613
+      }
+    ],
+    "answer": "Before any repair, always perform Lockout/Tagout (LOTO): switch off the machine, isolate all energy sources (electrical, hydraulic, pneumatic), attach your personal lock and tag, and verify zero energy by attempting to start the machine. [safety_procedures.txt]"
+  },
+  {
+    "timestamp": "2026-12-28T00:15:11",
+    "question": "How often should temperature sensors be calibrated?",
+    "retrieved": [
+      {
+        "text": "SENSOR CALIBRATION AND FAULT GUIDE (Sample document created for this assignment)\n\nTemperature sensors\nCalibrate temperature sensors (RTDs and thermocouples) every 6 months against a reference thermometer. A sensor that reads 0 or a fixed value while the process is clearly running usually has a broken wire or a loose terminal. Check the wiring before replacing the sensor.",
+        "source": "sensor_calibration.txt",
+        "distance": 0.374
+      },
+      {
+        "text": "nal. Check the wiring before replacing the sensor.\n\nPressure sensors\nCalibrate pressure transmitters every 12 months using a calibrated pressure source at 0, 50 and 100 percent of the range. Readings that jump randomly often point to electrical noise, a damaged cable shield, or a failing transmitter.",
+        "source": "sensor_calibration.txt",
+        "distance": 0.475
+      },
+      {
+        "text": "perating hours\n- Grease roller and motor bearings.\n\nMonthly\n- Inspect electrical panels for loose connections and signs of heat damage.\n- Test emergency stop buttons on every machine.\n\nEvery 6 months\n- Calibrate temperature sensors.\n\nEvery 12 months\n- Calibrate pressure transmitters.\n- Megger test critical motors.",
+        "source": "preventive_maintenance_schedule.txt",
+        "distance": 0.514
+      }
+    ],
+    "answer": "Temperature sensors should be calibrated every 6 months. [sensor_calibration.txt]"
+  },
+  {
+    "timestamp": "2026-12-28T00:15:12",
+    "question": "My pressure sensor readings jump randomly. What could be the cause?",
+    "retrieved": [
+      {
+        "text": "nal. Check the wiring before replacing the sensor.\n\nPressure sensors\nCalibrate pressure transmitters every 12 months using a calibrated pressure source at 0, 50 and 100 percent of the range. Readings that jump randomly often point to electrical noise, a damaged cable shield, or a failing transmitter.",
+        "source": "sensor_calibration.txt",
+        "distance": 0.267
+      },
+      {
+        "text": "SENSOR CALIBRATION AND FAULT GUIDE (Sample document created for this assignment)\n\nTemperature sensors\nCalibrate temperature sensors (RTDs and thermocouples) every 6 months against a reference thermometer. A sensor that reads 0 or a fixed value while the process is clearly running usually has a broken wire or a loose terminal. Check the wiring before replacing the sensor.",
+        "source": "sensor_calibration.txt",
+        "distance": 0.548
+      }
+    ],
+    "answer": "Random jumps in pressure sensor readings are usually caused by electrical noise, a damaged cable shield, or a failing transmitter. [sensor_calibration.txt]"
+  },
+  {
+    "timestamp": "2026-12-28T00:15:12",
+    "question": "How often should I grease the bearings?",
+    "retrieved": [
+      {
+        "text": " any bearing that feels rough when turned by hand.\n\n3. Belt tracking\nIf the belt drifts to one side, adjust the tail pulley take-up screws in small steps of a quarter turn and run the belt empty for two minutes between adjustments.\n\n4. Lubrication\nLubricate roller bearings every 250 operating hours with lithium-based grease. Do not over-grease, as excess grease attracts dust.",
+        "source": "conveyor_belt_maintenance.txt",
+        "distance": 0.384
+      },
+      {
+        "text": "perating hours\n- Grease roller and motor bearings.\n\nMonthly\n- Inspect electrical panels for loose connections and signs of heat damage.\n- Test emergency stop buttons on every machine.\n\nEvery 6 months\n- Calibrate temperature sensors.\n\nEvery 12 months\n- Calibrate pressure transmitters.\n- Megger test critical motors.",
+        "source": "preventive_maintenance_schedule.txt",
+        "distance": 0.529
+      },
+      {
+        "text": "PREVENTIVE MAINTENANCE SCHEDULE (Sample document created for this assignment)\n\nDaily\n- Inspect conveyor belt tension and tracking.\n- Check hydraulic oil level and look for leaks under presses.\n- Listen for unusual noise from motors and gearboxes.\n\nWeekly\n- Clean cooling fins on all electric motors.\n- Check air filters on compressors.\n\nEvery 250 operating hours\n- Grease roller and motor bearings.",
+        "source": "preventive_maintenance_schedule.txt",
+        "distance": 0.599
+      }
+    ],
+    "answer": "Grease the roller and motor bearings **every 250 operating hours** [conveyor_belt_maintenance.txt] [preventive_maintenance_schedule.txt]"
+  },
+  {
+    "timestamp": "2026-12-28T00:15:13",
+    "question": "There is a small oil drip under the hydraulic press. Is it urgent?",
+    "retrieved": [
+      {
+        "text": "ssure transmitters.\n- Megger test critical motors.\n\nSmall hydraulic leaks\nA small oil drip that does not affect production should be logged and repaired at the next planned maintenance window. Replace the seal or tighten the fitting and clean up the spilled oil to prevent slips.",
+        "source": "preventive_maintenance_schedule.txt",
+        "distance": 0.56
+      }
+    ],
+    "answer": "It is not urgent; a small oil drip that doesn’t affect production should be logged and repaired during the next planned maintenance window, though the spill should be cleaned up to prevent slips. [preventive_maintenance_schedule.txt]"
+  },
+  {
+    "timestamp": "2026-12-28T00:15:13",
+    "question": "Who invented the telephone?",
+    "retrieved": [],
+    "answer": "The knowledge base does not contain enough information to answer this."
+  },
+  {
+    "timestamp": "2026-12-28T00:15:13",
+    "question": "What is the capital of France?",
+    "retrieved": [],
+    "answer": "The knowledge base does not contain enough information to answer this."
+  }
+]

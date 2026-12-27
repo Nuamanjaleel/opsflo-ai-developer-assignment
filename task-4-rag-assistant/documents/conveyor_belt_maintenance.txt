@@ -1,0 +1,16 @@
+CONVEYOR BELT MAINTENANCE MANUAL (Sample document created for this assignment)
+
+1. Daily inspection
+Check belt tension at the start of every shift. A correctly tensioned belt deflects about 2 to 3 cm when pressed at the midpoint between rollers. Look for fraying edges, cuts, and material build-up on the belt surface.
+
+2. Vibration
+Unusual vibration on a conveyor belt is most often caused by misaligned rollers, a loose belt, worn bearings, or material stuck to the pulleys. Stop the conveyor, isolate power, and inspect roller alignment with a straight edge. Clean the pulleys and replace any bearing that feels rough when turned by hand.
+
+3. Belt tracking
+If the belt drifts to one side, adjust the tail pulley take-up screws in small steps of a quarter turn and run the belt empty for two minutes between adjustments.
+
+4. Lubrication
+Lubricate roller bearings every 250 operating hours with lithium-based grease. Do not over-grease, as excess grease attracts dust.
+
+5. Replacement interval
+Replace the belt when cracks are deeper than 2 mm or when the belt has stretched beyond the take-up adjustment range.

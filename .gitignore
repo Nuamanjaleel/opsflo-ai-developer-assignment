@@ -1,0 +1,7 @@
+venv/
+.env
+__pycache__/
+*.pyc
+*.db
+task-4-rag-assistant/vector_db/
+.ipynb_checkpoints/

@@ -1,0 +1,14 @@
+SENSOR CALIBRATION AND FAULT GUIDE (Sample document created for this assignment)
+
+Temperature sensors
+Calibrate temperature sensors (RTDs and thermocouples) every 6 months against a reference thermometer. A sensor that reads 0 or a fixed value while the process is clearly running usually has a broken wire or a loose terminal. Check the wiring before replacing the sensor.
+
+Pressure sensors
+Calibrate pressure transmitters every 12 months using a calibrated pressure source at 0, 50 and 100 percent of the range. Readings that jump randomly often point to electrical noise, a damaged cable shield, or a failing transmitter.
+
+Calibration procedure
+1. Isolate the sensor from the process.
+2. Connect the reference instrument.
+3. Record readings at the test points.
+4. Adjust zero and span until the error is within 0.5 percent.
+5. Record the result in the calibration log with the date and technician name.

@@ -1,0 +1,13 @@
+MAINTENANCE SAFETY PROCEDURES (Sample document created for this assignment)
+
+Before any repair
+Always perform Lockout/Tagout (LOTO) before working on equipment: switch off the machine, isolate all energy sources (electrical, hydraulic, pneumatic), attach your personal lock and tag, and verify zero energy by trying to start the machine.
+
+Personal protective equipment
+Wear safety glasses, gloves suited to the task, and safety shoes. Use insulated gloves and tools for any electrical work. Hearing protection is required near presses and compressors.
+
+Electrical hazards
+Sparks, exposed wires, or a burning smell are emergencies. Stop the equipment from a safe distance using the emergency stop, keep people away, and call the electrical supervisor. Never touch a junction box that is sparking.
+
+After the repair
+Remove tools, reinstall all guards, remove your lock only after informing the operator, and test-run the machine before handing it back to production.

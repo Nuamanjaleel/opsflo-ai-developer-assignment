@@ -1,0 +1,13 @@
+ELECTRIC MOTOR TROUBLESHOOTING GUIDE (Sample document created for this assignment)
+
+Overheating
+A motor running hotter than 80 degrees Celsius on the frame needs attention. Common causes are overloading, blocked cooling fins, low supply voltage, a failed cooling fan, or bearing friction. Clean the cooling fins, measure the current draw, and compare it with the nameplate rating.
+
+Burning smell
+A burning smell usually means insulation damage in the windings. Shut the motor down immediately and do not restart it until an electrician has tested the winding insulation with a megger. Insulation resistance below 1 megaohm means the motor must be rewound or replaced.
+
+Motor does not start
+Check the supply fuses and circuit breaker first, then the contactor and overload relay. If the motor hums but does not turn, the shaft may be seized or one supply phase may be missing.
+
+Frequent breaker trips
+Repeated tripping indicates a short circuit, a ground fault, or sustained overload. Treat this as an electrical hazard and escalate to the electrical maintenance team.

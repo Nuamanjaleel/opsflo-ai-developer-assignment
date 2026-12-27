@@ -1,0 +1,10 @@
+The motor is overheating and there is a burning smell near the control panel.
+Conveyor belt is making a loud grinding noise but still running.
+Temperature sensor on line 3 is showing 0 degrees even though the oven is hot.
+Main circuit breaker keeps tripping and the machine has stopped completely.
+Small oil drip under the hydraulic press, production is normal.
+Pressure gauge readings jump randomly between 2 and 9 bar.
+Something is wrong with the machine.
+The paint on the guard rail is peeling.
+Sparks are coming from the junction box of the packaging unit!
+The robotic arm moves slower than usual during the pick cycle.

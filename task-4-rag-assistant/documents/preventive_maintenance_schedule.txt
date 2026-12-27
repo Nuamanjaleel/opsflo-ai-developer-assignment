@@ -1,0 +1,27 @@
+PREVENTIVE MAINTENANCE SCHEDULE (Sample document created for this assignment)
+
+Daily
+- Inspect conveyor belt tension and tracking.
+- Check hydraulic oil level and look for leaks under presses.
+- Listen for unusual noise from motors and gearboxes.
+
+Weekly
+- Clean cooling fins on all electric motors.
+- Check air filters on compressors.
+
+Every 250 operating hours
+- Grease roller and motor bearings.
+
+Monthly
+- Inspect electrical panels for loose connections and signs of heat damage.
+- Test emergency stop buttons on every machine.
+
+Every 6 months
+- Calibrate temperature sensors.
+
+Every 12 months
+- Calibrate pressure transmitters.
+- Megger test critical motors.
+
+Small hydraulic leaks
+A small oil drip that does not affect production should be logged and repaired at the next planned maintenance window. Replace the seal or tighten the fitting and clean up the spilled oil to prevent slips.

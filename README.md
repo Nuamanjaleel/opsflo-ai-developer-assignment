@@ -24,6 +24,10 @@ copy .env.example .env       # then put your GROQ_API_KEY in .env
 ## Run
 See the README inside each task folder.
 
+## Results summary
+- **Task 1:** all 10 sample complaints classified with sensible category and priority (see `task-1-maintenance-agent/sample_outputs/results.json`).
+- **Task 4:** 8 of 8 maintenance questions answered from the right documents with citations; 2 off-topic questions correctly refused (see `task-4-rag-assistant/sample_outputs/results.json`).
+
 ## Documentation
 - `documentation/architecture.md`
 - `documentation/assumptions.md`

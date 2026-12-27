@@ -40,4 +40,6 @@ def answer(question: str, chunks: list[dict]) -> str:
             {"role": "user", "content": f"Context:\n{context}\n\nQuestion: {question}"},
         ],
     )
-    return response.choices[0].message.content.strip()
+    text = response.choices[0].message.content.strip()
+    # Some models cite with 【 】 brackets; normalise to [ ] for consistent output.
+    return text.replace("【", " [").replace("】", "]").replace("  [", " [")

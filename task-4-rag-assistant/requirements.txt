@@ -1,4 +1,4 @@
 groq
 python-dotenv
 chromadb
-sentence-transformers
+sentence-transformers>=3.0.0

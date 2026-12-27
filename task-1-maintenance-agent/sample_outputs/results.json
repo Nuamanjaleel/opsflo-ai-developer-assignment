@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "complaint": "The motor is overheating and there is a burning smell near the control panel.",
+    "category": "Electrical",
+    "priority": "High",
+    "reason": "Motor overheating with burning smell poses a safety hazard"
+  },
+  {
+    "id": 2,
+    "complaint": "Conveyor belt is making a loud grinding noise but still running.",
+    "category": "Mechanical",
+    "priority": "Medium",
+    "reason": "Loud grinding noise from conveyor belt indicates mechanical wear"
+  },
+  {
+    "id": 3,
+    "complaint": "Temperature sensor on line 3 is showing 0 degrees even though the oven is hot.",
+    "category": "Sensor",
+    "priority": "Medium",
+    "reason": "Temperature sensor on line 3 reports 0\u00b0C despite hot oven"
+  },
+  {
+    "id": 4,
+    "complaint": "Main circuit breaker keeps tripping and the machine has stopped completely.",
+    "category": "Electrical",
+    "priority": "High",
+    "reason": "Main breaker trips causing complete shutdown"
+  },
+  {
+    "id": 5,
+    "complaint": "Small oil drip under the hydraulic press, production is normal.",
+    "category": "Mechanical",
+    "priority": "Low",
+    "reason": "Small oil leak observed under hydraulic press"
+  },
+  {
+    "id": 6,
+    "complaint": "Pressure gauge readings jump randomly between 2 and 9 bar.",
+    "category": "Sensor",
+    "priority": "Medium",
+    "reason": "Pressure gauge shows erratic readings"
+  },
+  {
+    "id": 7,
+    "complaint": "Something is wrong with the machine.",
+    "category": "Unknown",
+    "priority": "Low",
+    "reason": "Complaint is vague and lacks details"
+  },
+  {
+    "id": 8,
+    "complaint": "The paint on the guard rail is peeling.",
+    "category": "Unknown",
+    "priority": "Low",
+    "reason": "Paint peeling on guard rail is a cosmetic issue"
+  },
+  {
+    "id": 9,
+    "complaint": "Sparks are coming from the junction box of the packaging unit!",
+    "category": "Electrical",
+    "priority": "High",
+    "reason": "Sparks from the junction box pose an electrical safety hazard"
+  },
+  {
+    "id": 10,
+    "complaint": "The robotic arm moves slower than usual during the pick cycle.",
+    "category": "Mechanical",
+    "priority": "Medium",
+    "reason": "Robotic arm movement speed reduced, indicating mechanical performance issue"
+  }
+]

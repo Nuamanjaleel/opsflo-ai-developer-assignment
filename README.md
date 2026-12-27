@@ -27,7 +27,7 @@ copy .env.example .env       # then put your GROQ_API_KEY in .env
 **Command line:** see the README inside each task folder.
 
 ## Live demo
-_Streamlit Community Cloud link: to be added after deployment._
+**https://opsflo-ai-developer-assignment-nuaman.streamlit.app/** (Streamlit Community Cloud; the first load after inactivity can take a minute while the app wakes up)
 
 ## Results summary
 - **Task 1:** all 10 sample complaints classified with sensible category and priority (see `task-1-maintenance-agent/sample_outputs/results.json`).
